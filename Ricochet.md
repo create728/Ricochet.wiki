@@ -1,4 +1,4 @@
-**Ricochet** is a game by Adélard Tremblay (not his real name), known as create728 on GitHub, and the main focus of this wiki. The game is [[Atari Breakout]]-styled.
+**Ricochet** is a game by Adélard Tremblay (not his real name), known as create728 on GitHub, and the main focus of this wiki. The game is [[Atari Breakout]]-styled. It is available as an HTML file, and an APK file.
 
 # GitHub repository
 ## Licence
@@ -32,5 +32,7 @@ For more information, please refer to <https://unlicense.org>".
 A README file is a file used as an introduction to the particular work, in this case, Ricochet. It typically gives a tutorial on how to play the game, that is text-based. Almost all README text files have the .md file extension, meaning they use Markdown to give clear instructions. Some use .txt or .html. This one, like most others, uses Markdown.
 ## index.html
 This is the game itself, formerly known as ricochet.html.
+## Ricochet_1.apk
+The APK version of the game to be played on Android. An app for iOS has not been confirmed.
 ### How to play
 To learn how to play this game, check the [[README|https://github.com/create728/Ricochet/blob/main/README.md]].
