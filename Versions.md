@@ -16,6 +16,9 @@ A light mode was added, with the original theme being dark mode. The default the
 ## v1.2.1 
 This version introduced bug fixes somewhere in-between the major and minor levels. It gave way to Android accessibility, FPS enhancing, and the centering of bricks so that there were precisely 24 pixels of nothingness between the bricks and game edge.
 
+## v1.3
+The last of the v1.x family, it introduced an APK based on v1.2.1 for the Web.
+
 # v2.x family
 ## v2.0
-This has yet to come, and refers to a particular major update, in which case we will move on to the v2.x family.
+The version was introduced on November 1, 2026, adding sound effects, machine accessibility, levels, a high score, a brick turning into particles when the ball hits one of them, and a 100-point bonus for clearing a wall. The biggest update the game will ever have, because not even v3.0 will compete.
