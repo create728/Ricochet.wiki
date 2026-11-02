@@ -34,5 +34,5 @@ A README file is a file used as an introduction to the particular work, in this 
 This is the game itself, formerly known as ricochet.html.
 ## Ricochet_1.apk
 The APK version of the game to be played on Android. An app for iOS has not been confirmed.
-### How to play
+# How to play
 To learn how to play this game, check the [[README|https://github.com/create728/Ricochet/blob/main/README.md]].
